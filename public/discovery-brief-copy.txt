@@ -1,0 +1,676 @@
+================================================================================
+OSD SMART SCHOLAR CONNECT -- DISCOVERY BRIEF
+Decision Studio | February 25, 2026
+================================================================================
+
+SUBTITLE: From Static Administration to Structured Talent Intelligence
+
+CORE THESIS:
+A lifecycle-aware matching layer that turns existing program data into
+explainable scholar-to-facility and peer-to-peer connections -- without
+becoming a social platform. The SMART program already holds enough
+structured and textual data to power an explainable, lifecycle-aware
+recommendation system. The key design move: separate MATCHING from
+MESSAGING. Surface intelligent introductions. Never host discourse.
+
+CLIENT: DoD SMART Program
+BUDGET: $750K (Option Year)
+DEADLINE: Obligate by July 2026
+
+================================================================================
+SECTION NAV: Situation > Problem Framing > Personas > User Storyboards >
+             Lifecycle Map > Platform Behavior > Constraints > Next Steps
+================================================================================
+
+
+================================================================================
+01 -- CURRENT SITUATION
+What the triage call exposed and why it matters
+================================================================================
+
+THE SURFACE REQUEST
+Stakeholders want connection. Scholars want visibility into peers. Facilities
+want best-practice sharing. Alumni engagement is informal. EY recommended
+building a SMART network.
+
+THE IMMEDIATE PUSHBACK
+Slack, Discord, any open forum -- all rejected. Moderation risk is too high.
+Past unofficial channels spread misinformation. The fear: a government-owned
+social platform creates liability, not value.
+
+THE PIVOT MOMENT
+The conversation shifted when one question landed:
+  "What if we separate matching from messaging?"
+That reframed everything. SMART already does matching -- applicants to
+facilities, facilities to applicants. But today it is static, opaque, and
+disconnected from the full scholar lifecycle.
+
+STRATEGIC CONTEXT
+  Budget:          $750K unplanned funds in current option year; must be
+                   obligated by July 2026
+  Recompete:       Approaching recompete; solution serves as a win theme
+                   and strategic differentiator
+  Prior Attempts:  Pitched 3x before (EVP, Talent Ignite) -- failed because
+                   slides replaced demos
+  Client Signal:   New deputy director has expressed interest in AI/ML
+                   capabilities
+
+THE REAL STRATEGIC QUESTION
+The most important moment in the triage call was not technical. It was
+positional:
+  Are we... Administrators of scholarships?
+  Or...     Architects of a federal STEM talent ecosystem?
+That distinction will define the recompete.
+
+
+================================================================================
+02 -- WHAT THE TRIAGE CALL REVEALED
+Four structural realities beneath the surface discussion
+================================================================================
+
+PROBLEM 01: Visibility, Not Communication, Is the Gap
+  Scholars:
+    - Cannot see peers doing similar research
+    - Cannot see who is at their facility or school
+    - Cannot see career paths of those who came before them
+    - Cannot see why they were matched to a facility
+  Applicants:
+    - Cannot see why facilities were recommended
+    - Cannot see how recommendations were derived
+    - Cannot refine preferences with real signals
+  Facilities:
+    - Cannot see multi-factor alignment indicators
+    - Cannot see historical selection patterns
+    - Cannot access explainable similarity metrics
+  >> The data already exists. It just is not surfaced intelligently.
+
+PROBLEM 02: Moderation Is the Red Line
+No messaging. No threads. No comments. No content hosting. The architecture
+must deliver structured introductions only. Contact happens out-of-band,
+through channels scholars already own. This constraint is non-negotiable and
+it eliminates every proposal that looks like a social platform.
+
+PROBLEM 03: The Lifecycle Is an Undeveloped Product Architecture
+SMART tracks a multi-phase journey: Application, Onboarding, Degree Pursuit,
+Service Commitment, Post-Service. Each phase implies different user needs,
+different identity states, and different matching opportunities. Today those
+phases exist in policy, not in product. Matching logic is fragmented and
+phase-unaware.
+
+PROBLEM 04: No Connective Intelligence Layer Exists
+The program has structure: defined phases, stakeholders, data systems, award
+cycles, and service commitments. What it lacks is an intelligent layer that
+makes those structures discoverable, explainable, and useful to the people
+inside them.
+
+THE REFRAME
+The program does not need a collaboration tool. It needs a LIFECYCLE-AWARE
+MATCHING AND TALENT INTELLIGENCE LAYER that operationalizes EY
+recommendations, reduces misinformation risk, increases transparency, improves
+applicant confidence, and strengthens recompete positioning -- all without
+becoming a social platform.
+
+
+================================================================================
+03 -- USER PERSONAS
+Who walks through the platform and what they expect to see
+================================================================================
+
+--- MAYA CHEN -- Applicant ---
+Role: Prospective SMART Scholar
+Phase: Application Phase
+Quote: "I want to understand why these facilities are recommended. I should
+       not have to guess."
+Bio: Junior in chemical engineering at UC Davis. Applying during the Aug--Dec
+window. Knows she wants DoD research but has no visibility into which of 200+
+facilities fits her work.
+Goals:
+  - See which facilities match her research interests and career goals
+  - Understand why a facility was recommended
+  - Refine preferences based on real signals, not guesswork
+Pain Points:
+  - Facility pages are dense and indistinguishable
+  - Recommendation tool requires near-complete application before surfacing
+    results
+  - Recommendations appear with no explanation of derivation
+Platform Expectation:
+A guided interface that asks about her interests, shows recommended facilities
+with clear rationale, and lets her refine preferences step by step.
+
+
+--- JAMES RODRIGUEZ -- Phase 1 Scholar ---
+Role: Active SMART Scholar (Degree Pursuit)
+Phase: Phase 1
+Quote: "I want to know who else is doing what I am doing -- not just by
+       discipline, but by actual research adjacency."
+Bio: Second-year PhD candidate in aerospace engineering at Georgia Tech.
+Funded by SMART, assigned to a Navy research lab. Completed first summer
+internship. Wants to find scholars doing adjacent propulsion research.
+Goals:
+  - Discover scholars doing similar research across facilities
+  - Find a peer mentor one to two years ahead in the same discipline
+  - Surface relevant professional development opportunities
+Pain Points:
+  - No visibility into who else in SMART studies similar topics
+  - Met other scholars only by chance during internship
+  - Heard about a seed-grant recipient doing related work but cannot find them
+Platform Expectation:
+Opens his dashboard and sees 'People Like You' -- top five scholars matched
+by research adjacency, each with a clear explanation of why the match was
+surfaced.
+
+
+--- AISHA THOMPSON -- Phase 2 Scholar ---
+Role: Service Commitment Employee
+Phase: Phase 2
+Quote: "I want to see who followed a path like mine. Where did they end up?"
+Bio: Recently graduated with an MS in cybersecurity. Just started full-time
+at an Army lab in Alabama. One-year awardee, so no internship -- she arrived
+knowing no one.
+Goals:
+  - Find other SMART scholars at or near her facility
+  - See career trajectories of alumni who walked similar paths
+  - Access mentoring from experienced professionals
+Pain Points:
+  - No internship meant no early peer network
+  - Isolated as a young professional in an unfamiliar city
+  - No official channel to connect with scholars who share her experience
+Platform Expectation:
+A career trajectory view showing alumni who had similar paths, geographic
+proximity matches, and an opt-in toggle to make herself discoverable to future
+one-year awardees.
+
+
+--- DR. MARK PATEL -- Facility POC ---
+Role: Sponsoring Facility Point of Contact
+Phase: All Phases
+Quote: "I need defensible alignment signals, not just a similarity score."
+Bio: Branch chief at an Air Force research lab. Has sponsored eight SMART
+scholars over five years. Wants to improve his selection process and learn what
+other facility POCs are doing well.
+Goals:
+  - Discover applicants who are a strong mission fit, not just a degree match
+  - Understand multi-factor alignment beyond GPA and discipline
+  - Connect with peer POCs across DoD components
+Pain Points:
+  - Selection portal shows similarity scores with no rationale
+  - No channel to reach other facility POCs for best-practice sharing
+  - Spends significant time manually reviewing lengthy applicant essays
+Platform Expectation:
+Reviews applicants with explainable match cards: discipline alignment,
+historical selection patterns, overlapping research keywords, and a confidence
+score with transparent derivation.
+
+
+================================================================================
+04 -- USER STORYBOARDS
+Step-by-step walkthrough of what each persona experiences on the platform
+================================================================================
+
+--- APPLICANT FLOW: Maya Chen ---
+Scenario: Maya is mid-application and wants to understand which facilities
+align with her chemical engineering research. She has completed her profile
+and is now exploring recommendations.
+Mental Model: A structured federal STEM conference with intelligent
+introductions. She states her interests and gets curated recommendations. She
+never stands in a public forum.
+
+  Step 1: Guided Profile Builder
+    Action: Completes interest profile through a step-by-step guided flow
+    Under the Hood: Collects structured attributes (degree, discipline,
+      research interests, geography) and free-text research description
+    User Sees: Clean, guided flow asking focused questions one at a time with
+      a progress indicator showing completion
+
+  Step 2: Facility Recommendations
+    Action: Views personalized list of recommended sponsoring facilities
+    Under the Hood: Hybrid matching: structured attributes + semantic vector
+      matching on research text + historical selection pattern modifier
+    User Sees: Top 5--8 facilities as cards, each with a match confidence
+      indicator and a 'Why You're Seeing This' rationale
+
+  Step 3: Match Explainability Card
+    Action: Clicks into a facility to understand the match rationale
+    Under the Hood: Surfaces weighted scoring breakdown: discipline alignment,
+      research keyword overlap, geographic match, historical patterns
+    User Sees: '84% discipline alignment, overlapping keywords (catalysis,
+      polymer synthesis), geographic match, similar past award pattern.
+      Confidence: High.'
+
+  Step 4: Preference Refinement
+    Action: Adjusts priorities -- weights research fit above geography
+    Under the Hood: Matching weights recalculate in real-time; facility list
+      re-ranks
+    User Sees: Weight sliders and filters. List re-sorts immediately.
+      Rationale updates to reflect new priorities.
+
+  Step 5: Facility Detail View
+    Action: Explores a specific facility in depth
+    Under the Hood: Surfaces AI-generated facility summary from metadata, plus
+      aggregate scholar data (disciplines, typical award patterns)
+    User Sees: Readable facility profile with a concise summary, key stats,
+      and relevant context -- not a wall of raw text
+
+  Outcome: Maya submits her application with high-confidence facility
+  preferences, understanding exactly why each was recommended.
+
+  Explicitly Excluded:
+    x No messaging with facility POCs
+    x No discussion threads about facilities
+    x No public comments or reviews
+
+
+--- PHASE 1 SCHOLAR FLOW: James Rodriguez ---
+Scenario: James returned from his summer internship and wants to find SMART
+scholars doing adjacent propulsion research. He heard about a seed-grant
+recipient doing related work but has no way to find them.
+Mental Model: A research conference badge system that knows your interests and
+surfaces the five people you should meet -- without requiring you to scan a
+crowd.
+
+  Step 1: Scholar Dashboard
+    Action: Logs in and sees Phase 1 dashboard
+    Under the Hood: Lifecycle-aware: Phase 1 view emphasizes research
+      adjacency, peer connections, professional development. Differs from
+      applicant or Phase 2 views.
+    User Sees: Three sections: 'People Like You' (top matches), 'Research
+      Neighbors' (semantic similarity), 'Professional Development' (relevant
+      opportunities)
+
+  Step 2: People Like You
+    Action: Reviews top five scholar matches
+    Under the Hood: Semantic matching on research descriptions + structured
+      matching on discipline, degree level, facility type, award year
+    User Sees: Five scholar cards with name, institution, discipline, research
+      focus, and 'Why This Match' rationale
+
+  Step 3: Scholar Profile
+    Action: Clicks into a matched scholar to learn more
+    Under the Hood: Shows AI-generated summary from metadata, structured
+      attributes, and opted-in contact info if the scholar has enabled
+      discoverability
+    User Sees: Concise profile with research summary, key attributes, and
+      contact method (if opted in). No free-form bio required.
+
+  Step 4: Research Adjacency Explorer
+    Action: Searches for scholars working on specific propulsion topics
+    Under the Hood: Natural language query parsed against semantic embeddings;
+      click-based structured filters also available
+    User Sees: Search bar plus structured filters. Results as ranked match
+      cards with relevance indicators and explainability.
+
+  Step 5: Opt-In Controls
+    Action: Updates his own discoverability settings
+    Under the Hood: Granular opt-in toggles: discoverable? Contact visible?
+      Available for peer mentoring? All logged for governance.
+    User Sees: Simple toggles controlling visibility. He opts in for
+      research-topic discovery and peer mentoring but keeps email private.
+
+  Outcome: James discovers three scholars doing adjacent propulsion
+  research -- including a seed-grant recipient whose work overlaps his thesis.
+  He contacts them through their opted-in method.
+
+  Explicitly Excluded:
+    x No in-platform messaging or DMs
+    x No group chats or discussion boards
+    x No comment threads on profiles
+    x No content posting or sharing
+
+
+--- PHASE 2 SCHOLAR FLOW: Aisha Thompson ---
+Scenario: Aisha is 24, just started full-time at an Army lab in Alabama.
+One-year awardee, no internship, arrived knowing no one. She wants to find
+peers nearby and see where alumni like her ended up.
+Mental Model: A GPS for your career within the DoD -- showing not just where
+you are, but where others like you have traveled and who is nearby right now.
+
+  Step 1: Phase 2 Dashboard
+    Action: Logs in and sees service-commitment dashboard
+    Under the Hood: Phase 2 emphasis: geographic proximity, career trajectory
+      visibility, cross-facility peers, ambassador pathways
+    User Sees: 'Scholars Near You' (geographic matches), 'Career
+      Trajectories' (alumni paths), 'Cross-Facility Peers' (similar roles
+      elsewhere)
+
+  Step 2: Scholars Near You
+    Action: Explores who is at or near her facility
+    Under the Hood: Geographic proximity + facility assignment data. Shows
+      same-city, same-facility, commuting-distance matches.
+    User Sees: List of nearby scholars with facility, discipline, and
+      connection type (same facility, same city, same discipline)
+
+  Step 3: Career Trajectory View
+    Action: Explores where alumni with similar backgrounds ended up
+    Under the Hood: Historical analysis: identifies alumni with similar
+      discipline, facility type, career stage and surfaces their aggregated
+      paths
+    User Sees: Trajectory visualization: '40% stayed at facility, 25% moved
+      within DoD, 20% pursued PhD, 15% transitioned to private sector'
+
+  Step 4: Alumni Mentor Discovery
+    Action: Searches for alumni who opted in as mentors
+    Under the Hood: Filters alumni by mentoring toggle, matched by discipline
+      and career-stage relevance
+    User Sees: Curated mentor list with AI-generated summaries, career path,
+      contact method, and 'Why This Mentor' rationale
+
+  Step 5: Profile & Opt-In
+    Action: Makes herself discoverable to help future one-year awardees
+    Under the Hood: Opt-in controls for discoverability, mentoring
+      availability, contact sharing. Activity logged.
+    User Sees: Toggle switches plus 'Your Impact': 'You are discoverable
+      to 12 scholars at your facility and 34 in your discipline.'
+
+  Outcome: Aisha discovers two scholars at her facility she never knew
+  existed, connects with a cybersecurity alumna, and opts in to help future
+  one-year awardees.
+
+  Explicitly Excluded:
+    x No in-platform chat or messaging
+    x No social feed or status updates
+    x No informal content channels
+    x All contact through opted-in external methods
+
+
+--- FACILITY POC FLOW: Dr. Mark Patel ---
+Scenario: Dr. Patel is reviewing applicants during the selection period and
+wants more defensible alignment signals beyond GPA and discipline codes.
+Mental Model: An executive recruiter's dashboard that surfaces the 'why'
+behind every candidate -- not just a stack rank, but an argument for each
+match.
+
+  Step 1: Selection Dashboard
+    Action: Opens applicant review dashboard
+    Under the Hood: Hybrid scoring: structured matching + semantic matching on
+      research text + historical selection pattern modifier
+    User Sees: Ranked applicant list with match scores. Each shows an
+      AI-generated summary instead of requiring full essay review.
+
+  Step 2: Applicant Match Card
+    Action: Reviews a specific applicant's explainable match rationale
+    Under the Hood: Generates a structured 'because' statement for every
+      match, breaking down scoring dimensions transparently
+    User Sees: '84% discipline alignment (Materials Science), similar past
+      selection pattern, overlapping keywords (composite structures, fatigue
+      analysis), geographic match. Confidence: High.'
+
+  Step 3: Historical Pattern Context
+    Action: Explores what his facility has historically selected
+    Under the Hood: Aggregated analysis: past disciplines, degree levels,
+      research areas, retention rates
+    User Sees: '8 scholars over 5 years. 75% MS-level, 60% materials science
+      or related. Retention after service commitment: 62%.'
+
+  Step 4: Cross-Facility POC Discovery
+    Action: Looks for peer POCs at similar facilities
+    Under the Hood: Facility-to-facility matching: similar mission, similar
+      scholar disciplines, similar onboarding challenges
+    User Sees: Peer facilities and POCs (if opted in) with rationale: 'Similar
+      mission profile, both sponsor materials science scholars.'
+
+  Outcome: Dr. Patel makes a selection decision he can defend with data. He
+  also discovers a Navy-lab POC sponsoring similar scholars and compares
+  onboarding approaches.
+
+  Explicitly Excluded:
+    x No direct messaging to applicants
+    x No applicant discussion forums
+    x No unstructured feedback channels
+
+
+================================================================================
+05 -- LIFECYCLE-AWARE PLATFORM BEHAVIOR
+The interface evolves with the user -- matching logic and content change by phase
+================================================================================
+
+--- APPLICATION (Aug -- Dec) ---
+  Interface Focus: Facility-focused. The user is exploring outward --
+    discovering where they might go.
+  Matching Focus:
+    - Facility recommendations with explainability
+    - Preference refinement using intelligent signals
+    - Guided profile building
+  UX Behavior:
+    - 'People Like You' shows facilities, not people
+    - 'Why You're Seeing This' explains every facility match
+    - Filters: discipline, location, mission area, facility size
+
+--- PHASE 0: ONBOARDING (Apr -- Jul) ---
+  Interface Focus: People-focused. The user is looking inward -- discovering
+    who shares their context.
+  Matching Focus:
+    - Peer orientation: who else is starting at your facility?
+    - Early community awareness across your discipline
+    - Professional development signals for incoming scholars
+  UX Behavior:
+    - 'People Like You' shifts to incoming cohort matches
+    - 'Why You're Seeing This' emphasizes shared facility, discipline,
+      start date
+    - Opt-in controls introduced: choose whether to be discoverable to your
+      cohort
+
+--- PHASE 1: DEGREE PURSUIT (1--5 Years) ---
+  Interface Focus: Research-focused. The user is looking laterally --
+    discovering who is doing what they do.
+  Matching Focus:
+    - Research adjacency via semantic matching on thesis/research text
+    - Alumni trajectory clustering: who followed similar paths?
+    - Professional development relevant to current trajectory
+    - Internship cohort discovery: who else is at my facility this summer?
+  UX Behavior:
+    - 'People Like You' shows research-adjacent scholars and peer mentors
+    - 'Why You're Seeing This' highlights keyword overlap and trajectory
+      similarity
+    - Filters: discipline, research area, career stage, facility, geography
+    - Free-text search: 'scholars doing propulsion research at Navy labs'
+
+--- PHASE 2: SERVICE COMMITMENT (1--5 Years) ---
+  Interface Focus: Career-focused. The user is looking forward -- discovering
+    where they might go next.
+  Matching Focus:
+    - Cross-facility peers in similar roles
+    - Career band visibility: where do people like you end up?
+    - Geographic proximity: who is near you?
+    - Ambassador pathways: leadership and mentoring opportunities
+  UX Behavior:
+    - 'People Like You' shows geographic and career-trajectory matches
+    - 'Why You're Seeing This' includes proximity, role similarity, career
+      overlap
+    - Career trajectory view: aggregated alumni paths
+    - Opt-in: toggle to become a mentor or ambassador
+
+--- PHASE 3: POST-SERVICE (Ongoing) ---
+  Interface Focus: Contribution-focused. The user is looking back -- helping
+    those who follow the path they walked.
+  Matching Focus:
+    - Alumni opt-in mentoring: connect with current scholars
+    - Long-term SMART network identity
+    - Alumni-to-alumni professional connections
+  UX Behavior:
+    - 'People Like You' shows current scholars seeking mentors in your
+      discipline
+    - 'Why You're Seeing This' highlights mentoring relevance and career
+      alignment
+    - Opt-in controls: mentoring, contact method, discoverability
+    - 'Your Impact': how many scholars you have been matched with
+
+NOTE: RETENTION SCHOLARS (~9% of participants)
+Retention scholars are already employed at their facility before receiving the
+award. They skip site visits and internships, transitioning directly to
+Phase 2. The platform accounts for their pre-existing facility familiarity
+and focuses on cross-facility research connections and professional
+development.
+
+
+================================================================================
+06 -- PLATFORM BEHAVIOR & GOVERNANCE
+What the system does, how it scores, and what it explicitly does not do
+================================================================================
+
+CORE UX PATTERNS
+
+  'People Like You'
+  Every user sees their top matches. Content changes by phase: facilities for
+  applicants, research-adjacent scholars for Phase 1, geographic and
+  career-path peers for Phase 2, mentoring-seeking scholars for alumni.
+
+  'Why You're Seeing This'
+  Every recommendation answers 'why?' with a structured breakdown: dimension
+  scores, keyword overlaps, historical patterns, confidence level. Without
+  explainability, the system fails.
+
+  Filters & Search
+  Two input modes: free-text natural language queries and structured
+  click-based filters. Dimensions include discipline, location, phase, career
+  stage, facility type, and research area. Results re-rank in real time.
+
+  Opt-In Controls
+  Granular user-controlled toggles: discoverable? Contact method visible?
+  Available for mentoring? All discoverability is opt-in only. No one appears
+  unless they choose to.
+
+MULTI-ENTITY MATCHING
+All entities exist in the same embedding space, enabling arbitrary cross-type
+matching:
+  Applicant <-> Facility
+  Facility  <-> Applicant
+  Scholar   <-> Scholar
+  Scholar   <-> Alumni
+  Scholar   <-> Prof Dev
+
+HYBRID SCORING MODEL
+  Structured Attributes: Degree & discipline, Degree level (BS/MS/PhD),
+    Facility & geography, Award year & phase
+  Semantic Vectors: Research descriptions, Thesis abstracts, Interest
+    statements, Facility mission text
+  Historical Modifiers: Facility preference patterns, Past selection
+    tendencies, Retention signal analysis, Career trajectory clustering
+
+DATA GOVERNANCE (NON-NEGOTIABLE)
+  - Opt-in only: No one is visible unless they choose to be
+  - No messaging: The platform introduces; it does not host discourse
+  - No content hosting: No comments, posts, threads, or feeds
+  - Role-based access: Users see only what their role permits
+  - Full activity logging: All interactions logged for governance
+  - Synthetic data in prototype: No real PII in development or demos
+
+
+================================================================================
+07 -- CONSTRAINTS & RISKS
+Hard design constraints and key risks with mitigations
+================================================================================
+
+DESIGN CONSTRAINTS
+
+  C1: No Open Communication
+  Structured introductions only. No messaging, threads, comments, or content
+  hosting. Contact happens out-of-band through opted-in channels. This
+  neutralizes the moderation risk that killed previous proposals.
+
+  C2: ServiceNow Compatibility
+  SIMS runs on ServiceNow (MariaDB backend). The solution must integrate
+  within this environment or provide a seamless handoff. Technical
+  compatibility is a gating question.
+
+  C3: Data Sensitivity
+  Scholar PII, clearance status, and facility assignments are sensitive.
+  Prototype uses synthetic data only. Production must comply with DoD data
+  handling requirements.
+
+  C4: Timeline & Budget
+  $750K must be obligated by July 2026. This favors building on existing
+  capability over ground-up development. The prototype must demonstrate value
+  fast enough to justify the spend.
+
+KEY RISKS
+
+  [HIGH] Fourth-Time Pitch Fatigue
+  This concept has been pitched three times before (EVP, Talent Ignite). Each
+  time it was positioned as a nice-to-have and presented via slides.
+  Mitigation: Lead with a working prototype. Anchor to EY's independent
+  recommendations. Position as operational efficiency, not a community feature.
+
+  [MEDIUM] ServiceNow Integration Uncertainty
+  Unclear whether a Python-based matching engine or custom frontend can deploy
+  within the ServiceNow environment.
+  Mitigation: Technical assessment by dev team is an immediate next step.
+  Fallback architectures (standalone, API-backend) are documented.
+
+  [MEDIUM] No Executive Champion Yet
+  No fired-up executive sponsor currently. Environment is focused on
+  operational efficiency, not enhanced services.
+  Mitigation: Align messaging to operational value. New deputy director's AI
+  interest is a potential opening. EY recommendations provide independent
+  cover.
+
+
+================================================================================
+08 -- NEXT STEPS & PROTOTYPE SCOPE
+What the prototype must demonstrate and who does what by when
+================================================================================
+
+WHAT THE PROTOTYPE MUST DEMONSTRATE
+Enough to shift the conversation from slides to a working demo.
+  - Synthetic scholar dataset with structured attributes and short research
+    text
+  - Matching engine mock with hybrid scoring (structured + semantic)
+  - Explainability cards: transparent 'why' for every match
+  - Lifecycle toggle showing dashboard evolution across phases
+  - Applicant-to-facility recommendation with explanation
+  - Opt-in discoverability toggles
+  - No messaging features anywhere
+
+THIS WEEK (Feb 25--28, 2026)
+  Brandon:                  Distribute refined discovery brief for team review
+                            and validation
+  Janna / Heather / Jessica: 30-min scholar experience walkthrough: emotional
+                            journey, pain points, lived context
+  Janna / Heather:          Share SIMS data table headers (scholar profiles,
+                            facilities, applications) -- field names only,
+                            no PII
+  Belqees:                  Assess ServiceNow compatibility: Can Python run
+                            in SIMS? Can a custom frontend embed in the
+                            Scholar Portal?
+  Nathan:                   Build notional matching algorithm with synthetic
+                            data based on provided headers
+
+NEXT WEEK (Mar 2--6, 2026)
+  Brandon:                  Generate hi-fi prototype: applicant facility
+                            discovery, scholar matching with explainability,
+                            lifecycle dashboard
+  Nathan + Brandon:         Sync on matching output format: fields, rationale
+                            structure, and explainability card content
+  Brant + Tom:              Develop pitch structure: claims, warrants, grounds
+                            mapped to EY recommendations and storyboard
+                            narratives
+  Team:                     Review session: Does the prototype walkthrough
+                            hold up? Are we in the ballpark?
+
+FOLLOWING WEEKS (Mar 9+, 2026)
+  Janna:                    Present functional prototype and storyboard
+                            walkthrough to client (aligned to deputy's AI
+                            interest and EY findings)
+  Team:                     Iterate based on client feedback, scope refinement,
+                            and ServiceNow technical assessment
+  Brant + Tom:              Incorporate SMART talent intelligence layer as a
+                            win theme in recompete readiness strategy
+
+OPEN QUESTIONS
+  ? Can Python apps run in ServiceNow/SIMS, or must they be containerized
+    separately?
+  ? What specific data fields are available for matching? (Need SIMS table
+    headers)
+  ? Are there governance restrictions on using LLMs to process scholar
+    metadata?
+  ? What is realistic scholar adoption? What would drive opt-in?
+  ? Fully synthetic data for prototype, or obfuscated real data?
+  ? Success metrics: opt-in rates? Match quality scores? Time-to-connect
+    reduction?
+
+
+================================================================================
+FOOTER
+SMART Scholar Connect -- Discovery Brief
+Decision Studio | Prepared February 25, 2026
+Internal Working Document -- Not for Distribution
+================================================================================
